@@ -1,0 +1,9 @@
+grad-cam>=1.5
+lime>=0.2
+matplotlib>=3.8
+numpy>=1.26
+opencv-python>=4.9
+scikit-image>=0.22
+torch>=2.2
+ultralytics>=8.3
+
